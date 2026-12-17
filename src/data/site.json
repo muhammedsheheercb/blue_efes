@@ -1,0 +1,2353 @@
+{
+  "restaurant": {
+    "name": "Blue Efes",
+    "slug": "blue-efes",
+    "currency": "GBP",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "phone": "01743 669 889",
+    "email": null,
+    "address": "9 Claremont Street, Shrewsbury, SY1 1QG",
+    "about": null,
+    "opening_hours": {
+      "monday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "tuesday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "wednesday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "thursday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "friday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "saturday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      },
+      "sunday": {
+        "closed": false,
+        "open": "12:00",
+        "close": "22:00"
+      }
+    },
+    "hours_exceptions": [],
+    "booking_blackouts": [],
+    "status": "live"
+  },
+  "addressLines": ["9 Claremont Street", "Shrewsbury", "SY1 1QG"],
+  "area": "Shrewsbury",
+  "menu": [
+    {
+      "id": "s-0a5b2e45-5432-4780-a0a3-06f03eb1e0c8",
+      "title": "Spirits, beer & soft drinks",
+      "kicker": "From the bar",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-fd73309a-fcf9-4a13-a694-8216ff007c50",
+          "title": "Gin",
+          "blurb": null,
+          "items": [
+            {
+              "id": "852ec243-3ec1-451d-ac03-f0af87be1330",
+              "name": "Gordon's Gin",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "c9e29269-59d0-4bc4-afd0-54b2569a41ba",
+              "name": "Beefeater's (ask for flavours)",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "4ff99260-e608-4fd0-87bd-1d74452be987",
+              "name": "Hendrick's Gin",
+              "note": null,
+              "priceLabel": "£5.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "fc8f8ed7-a3dd-46da-aacb-47892da0ad1e",
+              "name": "Bombay Sapphire Gin",
+              "note": null,
+              "priceLabel": "£5.25",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-5708ab17-56b3-44ac-8bc1-3f10b593b4ca",
+          "title": "Vodka",
+          "blurb": null,
+          "items": [
+            {
+              "id": "ecfba278-6f26-42a2-8723-8e97a557e967",
+              "name": "Absolut Vodka",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "68fa1afb-1777-4ff8-bfa4-6d71cacf3332",
+              "name": "Smirnoff Vodka",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "da3c2076-7d61-4a3a-b17e-b49c9fb33229",
+              "name": "Grey Goose Vodka",
+              "note": null,
+              "priceLabel": "£5.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-c532fe7b-3f51-477e-8b93-95b449096c9e",
+          "title": "Whisky",
+          "blurb": null,
+          "items": [
+            {
+              "id": "abb8dd18-e546-4772-a29b-3ff2d0dfe254",
+              "name": "Jack Daniels",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "bd960892-0fea-49d7-b4c0-764c6d63e1de",
+              "name": "Jameson Whiskey",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "1478a96f-c295-4167-ac65-9f606f5cc647",
+              "name": "Glenfiddich",
+              "note": null,
+              "priceLabel": "£5.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "b2a79ff3-1503-44b0-a217-06f594619b6b",
+              "name": "Monkey Shoulder",
+              "note": null,
+              "priceLabel": "£5.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "d0fe6458-3fb4-4f26-b5d0-fcb941fdc80a",
+              "name": "Chivas Regal",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-61cdb891-985f-4e0c-a2d9-23774f69062e",
+          "title": "Rum",
+          "blurb": null,
+          "items": [
+            {
+              "id": "a9aeb647-029d-41cb-b128-12b6637a3e2a",
+              "name": "Captain Morgan (Spiced Gold)",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "8afdb259-248c-409d-994d-c6daeb7f55e2",
+              "name": "Bacardi Rum",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "e5397d84-20f4-4e77-9518-40c9d0833a04",
+              "name": "Malibu",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-6e4bee93-4c81-4fab-bf5d-853d3857c867",
+          "title": "Cognac",
+          "blurb": null,
+          "items": [
+            {
+              "id": "c499f37b-6664-4703-a8c4-ca8503349345",
+              "name": "Hennessy",
+              "note": null,
+              "priceLabel": "£5.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "2dc41425-5854-44b1-b82c-efd1e82db8c0",
+              "name": "Remy Martin",
+              "note": null,
+              "priceLabel": "£5.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "75f1393d-976b-4f68-a359-7f938eb6a8d6",
+              "name": "Courvoisier Cognac",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-9ff81152-f5f8-46c6-ad77-534ff8879d94",
+          "title": "Raki & Tequila",
+          "blurb": null,
+          "items": [
+            {
+              "id": "815235d9-7379-4dfd-af48-13fe599c3820",
+              "name": "Turkish Raki",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "0cee93ae-d182-4673-892f-0920f906a7e1",
+              "name": "Tequila",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-8927d400-df94-4d30-8fec-4446cb78ae79",
+          "title": "Liqueurs & Aperitifs",
+          "blurb": null,
+          "items": [
+            {
+              "id": "1e889a8d-9432-4e45-853f-3144f4651266",
+              "name": "Jagermeister",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7b129405-b2a6-4730-9444-a81c264edfad",
+              "name": "Sambuca",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "6c669896-dda6-412c-93ef-8d18610b1cc8",
+              "name": "Baileys",
+              "note": null,
+              "priceLabel": "£5.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "da43dc92-bec5-44df-a839-930a2d8d23e5",
+              "name": "Martini Bianco / Rosso",
+              "note": null,
+              "priceLabel": "£5.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "09d30a5f-d2a1-4f5c-a736-3a9969ce08ba",
+              "name": "Pimm's",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7dfe2b79-5fb3-449f-bcec-f9a9ad582da5",
+              "name": "Archers",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "24445c37-d3f5-46a6-b221-1733f25b2cc7",
+              "name": "Drambuie",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "1f2e21e5-8ede-47b9-b22d-629b576ec0f4",
+              "name": "Campari",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "bc8d9b41-d225-43d2-9b1d-11e51eaa09a6",
+              "name": "Limoncello",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-85231ec8-c4c6-4e31-b065-6f77afd661f5",
+          "title": "Beer & Cider",
+          "blurb": null,
+          "items": [
+            {
+              "id": "06d0e00f-d283-46d4-b868-7d51067e3ea5",
+              "name": "Efes (500ml) Bottle",
+              "note": null,
+              "priceLabel": "£5.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "d7302439-431c-4cf0-a138-1cb5b049cd94",
+              "name": "Efes Draught Pint",
+              "note": null,
+              "priceLabel": "£6.90",
+              "available": true,
+              "photo": "/dishes/d7302439-431c-4cf0-a138-1cb5b049cd94.jpeg"
+            },
+            {
+              "id": "c1ae4f09-922a-4221-9794-a304874c3ffc",
+              "name": "Budweiser (330ml)",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "c5be1c1e-0a63-451d-b62e-d6e06ccaf424",
+              "name": "San Miguel (330ml)",
+              "note": null,
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "b58414ed-9e9c-42e3-a808-160056e538d4",
+              "name": "Magners Cider (Pint)",
+              "note": null,
+              "priceLabel": "£5.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "59a8c023-59ad-40c1-89da-9ae0c34ecaf7",
+              "name": "Kopparberg (500ml)",
+              "note": "Strawberry & lime or mixed fruit.",
+              "priceLabel": "£6.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "a5f05a70-400b-4e16-9a68-789f2354db5b",
+              "name": "Alcohol-Free Beer",
+              "note": null,
+              "priceLabel": "£4.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "c502fdc1-6096-4c1d-841f-296de065acc5",
+              "name": "Efes Draught Half Pint",
+              "note": null,
+              "priceLabel": "£3.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "272076a1-13cb-4fc0-a308-8617eea276cd",
+              "name": "Peroni Pint",
+              "note": null,
+              "priceLabel": "£6.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "0972862a-9a2c-458a-8173-1212ec660efd",
+              "name": "Peroni Half Pint",
+              "note": null,
+              "priceLabel": "£3.50",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-da8f4a9b-2eb5-49ba-bd08-943eed3ec4f7",
+          "title": "Soft Drinks",
+          "blurb": null,
+          "items": [
+            {
+              "id": "018538de-7e7d-4219-8d26-408c26c7f36a",
+              "name": "Coke",
+              "note": null,
+              "priceLabel": "£4.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7ee18066-8ec5-480b-b32b-4ea437f014f1",
+              "name": "Coke Zero",
+              "note": null,
+              "priceLabel": "£4.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "ed5f5276-ec9a-49e3-922e-c7532a08166b",
+              "name": "Diet Coke",
+              "note": null,
+              "priceLabel": "£4.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "6eba0380-ec53-467c-9a91-58eb4fc3628a",
+              "name": "Lemonade",
+              "note": null,
+              "priceLabel": "£4.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "9d6963e7-e3dc-426a-81bd-051188dfeae9",
+              "name": "Turkish Fanta (Uludag Orange)",
+              "note": null,
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "c01501bd-3038-4d83-8160-d41d4eec8374",
+              "name": "Turkish Lemonade (Uludag Gazoz)",
+              "note": null,
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "27e41ca5-a401-41fc-b22e-39947fcfd624",
+              "name": "J2O",
+              "note": "Apple & raspberry or orange & passionfruit.",
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "a27cec8b-3367-4ce8-b261-bd20d61dd1f6",
+              "name": "Juice",
+              "note": "Cranberry, orange, apple or pineapple.",
+              "priceLabel": "£4.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "90ab789b-c284-496a-ad79-3503563797e9",
+              "name": "Still / Sparkling Water",
+              "note": null,
+              "priceLabel": "£3.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "8ac862fd-00a3-4a0c-8094-11c5565eb8bf",
+              "name": "Tonic Water",
+              "note": null,
+              "priceLabel": "£1.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "2f9adee5-a394-45af-9153-d764db704177",
+              "name": "Slim Tonic",
+              "note": null,
+              "priceLabel": "£1.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "aa4f285a-1276-42c9-a142-bc7c8d089b98",
+              "name": "Ayran",
+              "note": null,
+              "priceLabel": "£3.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "ba38a1ce-957f-4327-abe8-310e7fb0dd5c",
+              "name": "Appletiser",
+              "note": null,
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "fed312bf-b39d-4b65-89c5-12afd514e014",
+              "name": "Salgam (Beetroot Juice)",
+              "note": null,
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "2a138ec5-7d9f-4f3c-83d4-3839283a18e0",
+              "name": "Turkish Soda",
+              "note": null,
+              "priceLabel": "£3.75",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 54
+    },
+    {
+      "id": "s-ed962011-3b8f-4faa-b3f9-f83eb54522d8",
+      "title": "Wine",
+      "kicker": "To pour with dinner",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-36ff3d06-945d-405f-b141-c1507b26af05",
+          "title": "White",
+          "blurb": null,
+          "items": [
+            {
+              "id": "d599b78b-3559-4ded-afbf-b594b82d9182",
+              "name": "Villa Doluca White - Turkey",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£21.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "75eaca49-8106-4835-861d-f49e6ce29b68",
+              "name": "Sierra Grande Sauvignon Blanc - Chile",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£22.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "660dd8e6-67c4-470f-bbf8-c99685bdf501",
+              "name": "Mirabello Pinot Grigio - Italy",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£23.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "50d9ec94-24c9-4f4f-a234-700f1c6f5e03",
+              "name": "Cape Heights Chenin Blanc - South Africa",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£24.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "1b74efda-3b7b-475c-99f0-d01e43a3cf0f",
+              "name": "The Listening Station Chardonnay - Australia",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£25.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "07fa6b9a-d50a-4bf0-98b6-ef23d9af303d",
+              "name": "Kavaklidere Cankaya - Turkey",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£26.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "f883eeb7-1a9c-42b2-b25d-07f12e514a37",
+              "name": "Moko Marlborough Sauvignon Blanc - New Zealand",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£28.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-156d3329-f9d2-4266-ace2-828b20b4bde4",
+          "title": "Red",
+          "blurb": null,
+          "items": [
+            {
+              "id": "2681f139-da2c-4f4b-98ab-042910efbcd0",
+              "name": "Villa Doluca Red - Turkey",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£21.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "ebe74ee0-ad11-4021-a804-ebf35f8e1228",
+              "name": "The Last Stand Shiraz - Australia",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£25.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "8f77e2cd-bd24-4618-9b0f-1c5597f1ee32",
+              "name": "Sierra Grande Merlot - Chile",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£22.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "c5737003-b90f-46ee-bcd8-9d529d3821dc",
+              "name": "Nieto Senetiner Malbec - Argentina",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£26.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "302ad6c7-ed2b-4343-af92-166fe21da960",
+              "name": "Ontanon Ecologico Rioja - Spain",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£27.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "abe2267d-371a-40b1-9c6b-4ab13f1fe456",
+              "name": "Kavaklidere Yakut - Turkey",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£26.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "64d8c882-025d-4ea3-afb3-626511fc7c51",
+              "name": "Le Fou Pinot Noir - France",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£28.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "a53e897a-79d2-4996-b4a2-ece46d417e51",
+              "name": "Uggiano La Scoperta Chianti Riserva - Italy",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£30.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-a372bed5-e40a-4714-9e45-f48f167b7f6b",
+          "title": "Rosé",
+          "blurb": null,
+          "items": [
+            {
+              "id": "49f79e18-07f5-4d5e-b59f-3b8f6afe67ef",
+              "name": "Mirabello Pinot Grigio Rose (Blush) - Italy",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£24.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7d4a7542-43cd-4560-a5b9-9884dbe90118",
+              "name": "La Zin White Zinfandel Rose - USA",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£23.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-896c9d9c-604b-4897-b401-285c1a41ef56",
+          "title": "Prosecco",
+          "blurb": null,
+          "items": [
+            {
+              "id": "f17ecfaf-2193-45d7-848c-23ddb4ed4e3d",
+              "name": "Lunetta Prosecco Spumante Brut - Italy",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£29.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "62a66882-2243-4d2c-a2fa-795a123a1ad7",
+              "name": "Lunetta Prosecco Rose Extra Dry - Italy",
+              "note": "By the glass (175ml / 250ml) or by the bottle.",
+              "priceLabel": "£28.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 19
+    },
+    {
+      "id": "s-580591a8-6dfb-4a78-8d21-ce131b3ccdc5",
+      "title": "Cocktails, mocktails & shots",
+      "kicker": "Shaken and stirred",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-aec8f008-cdba-49bb-acc7-b7ee640e5c03",
+          "title": "Cocktails",
+          "blurb": null,
+          "items": [
+            {
+              "id": "b80542c1-8e85-4950-a736-ebb2d0744e5c",
+              "name": "Negroni",
+              "note": "Gin, Campari and sweet vermouth.",
+              "priceLabel": "£9.95",
+              "available": true,
+              "photo": "/dishes/b80542c1-8e85-4950-a736-ebb2d0744e5c.png"
+            },
+            {
+              "id": "af7982b6-5369-4f22-9bcb-9a00d08a97b1",
+              "name": "Cosmopolitan",
+              "note": "Vodka, Cointreau, lime juice and cranberry juice.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/af7982b6-5369-4f22-9bcb-9a00d08a97b1.png"
+            },
+            {
+              "id": "fa3377ae-ba5c-4922-acc7-dd3a2f241558",
+              "name": "Berry Cooler",
+              "note": "Vodka, Chambord, lime juice, cranberry juice and lemonade.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/fa3377ae-ba5c-4922-acc7-dd3a2f241558.png"
+            },
+            {
+              "id": "a2c6d0ee-bf23-40bd-8b1d-170d717c66fc",
+              "name": "Mojito",
+              "note": "White rum, lime juice, sugar syrup, mint and soda.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/a2c6d0ee-bf23-40bd-8b1d-170d717c66fc.png"
+            },
+            {
+              "id": "3d74a804-cf01-4e71-9556-e279038b3fba",
+              "name": "Screamingo",
+              "note": "Vodka, Baileys, Kahlua, amaretto, cream and milk.",
+              "priceLabel": "£9.95",
+              "available": true,
+              "photo": "/dishes/3d74a804-cf01-4e71-9556-e279038b3fba.png"
+            },
+            {
+              "id": "c8a59e75-ee0d-4c67-950c-3a3c0b10dc05",
+              "name": "Pina Colada",
+              "note": "White rum, pineapple juice and coconut cream.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/c8a59e75-ee0d-4c67-950c-3a3c0b10dc05.png"
+            },
+            {
+              "id": "55155408-8c67-41d2-93b8-f2ef634fb401",
+              "name": "Sex on the Beach",
+              "note": "Vodka, peach schnapps, orange juice and cranberry juice.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/55155408-8c67-41d2-93b8-f2ef634fb401.png"
+            },
+            {
+              "id": "fdf2d905-bc88-4a8e-a7aa-c86bf27ff3eb",
+              "name": "Porn Star Martini",
+              "note": "Vanilla vodka, passion fruit liqueur, passion fruit puree, vanilla syrup, lime juice and a shot of Prosecco.",
+              "priceLabel": "£9.95",
+              "available": true,
+              "photo": "/dishes/fdf2d905-bc88-4a8e-a7aa-c86bf27ff3eb.png"
+            },
+            {
+              "id": "3bfdef85-6de7-4a5c-ac0d-f93bdba83aa2",
+              "name": "Espresso Martini",
+              "note": "Vodka, Kahlua, espresso and sugar syrup.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/3bfdef85-6de7-4a5c-ac0d-f93bdba83aa2.png"
+            },
+            {
+              "id": "0b042cd2-59ca-449b-a048-a050fb126ad9",
+              "name": "Blue Hawaiian",
+              "note": "White rum, blue curacao, pineapple juice and coconut cream.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/0b042cd2-59ca-449b-a048-a050fb126ad9.png"
+            },
+            {
+              "id": "028317ac-6d82-41df-8a01-9476dc32fc8e",
+              "name": "Blue Lagoon",
+              "note": "Vodka, blue curacao, lime juice and lemonade.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/028317ac-6d82-41df-8a01-9476dc32fc8e.png"
+            },
+            {
+              "id": "3d93eb7b-8905-442a-b4f2-332a5bf4b548",
+              "name": "Aperol Spritz",
+              "note": "Aperol, Prosecco and soda water with orange slices.",
+              "priceLabel": "£8.95",
+              "available": true,
+              "photo": "/dishes/3d93eb7b-8905-442a-b4f2-332a5bf4b548.png"
+            }
+          ]
+        },
+        {
+          "id": "s-12bb32a5-ae28-453e-a19f-2c5e2ecee112",
+          "title": "Mocktails",
+          "blurb": null,
+          "items": [
+            {
+              "id": "cf69acc5-aeb6-459b-bbd4-3eb75fb4c7e8",
+              "name": "Virgin Mojito",
+              "note": "Mint, lime juice, sugar syrup and soda water.",
+              "priceLabel": "£6.95",
+              "available": true,
+              "photo": "/dishes/cf69acc5-aeb6-459b-bbd4-3eb75fb4c7e8.png"
+            },
+            {
+              "id": "5ee11523-ce91-496e-9eb2-7836bf50e654",
+              "name": "Strawberry Virgin Mojito",
+              "note": "Strawberry, lime juice, mint, sugar syrup and soda water.",
+              "priceLabel": "£6.95",
+              "available": true,
+              "photo": "/dishes/5ee11523-ce91-496e-9eb2-7836bf50e654.png"
+            },
+            {
+              "id": "a8ba48b5-494b-4252-9637-92ef8668b8a9",
+              "name": "Fuzzy Peach Mocktail",
+              "note": "Orange juice, peach juice, lemon juice and vanilla syrup.",
+              "priceLabel": "£6.95",
+              "available": true,
+              "photo": "/dishes/a8ba48b5-494b-4252-9637-92ef8668b8a9.png"
+            },
+            {
+              "id": "42406741-ea02-4830-8c5d-7809b7fd02b2",
+              "name": "Fruit Cocktail",
+              "note": "Orange, pineapple and cranberry juice with grenadine syrup.",
+              "priceLabel": "£6.95",
+              "available": true,
+              "photo": "/dishes/42406741-ea02-4830-8c5d-7809b7fd02b2.png"
+            },
+            {
+              "id": "e4efee0b-baa8-4f05-b164-14cdac4a7c40",
+              "name": "Virgin Pina Colada",
+              "note": "Pineapple juice and coconut cream.",
+              "priceLabel": "£6.95",
+              "available": true,
+              "photo": "/dishes/e4efee0b-baa8-4f05-b164-14cdac4a7c40.png"
+            }
+          ]
+        },
+        {
+          "id": "s-4241f12a-0b82-4876-b84f-94fad36672b7",
+          "title": "Shots",
+          "blurb": null,
+          "items": [
+            {
+              "id": "1a607eb8-5833-476e-8859-fb616674aa77",
+              "name": "Baby Guinness",
+              "note": "Coffee liqueur and Irish cream.",
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "379c46f8-d99f-44bb-9782-fedac8f5b4f2",
+              "name": "Blue Kamikaze",
+              "note": "Vodka, blue curacao and lime juice.",
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "f6115945-0d85-48df-8bed-32c3c662b245",
+              "name": "Bloody Brain",
+              "note": "Peach schnapps, Irish cream and grenadine.",
+              "priceLabel": "£4.95",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 20
+    },
+    {
+      "id": "s-46c19b63-bb59-4091-a11d-d71716e757af",
+      "title": "Starters",
+      "kicker": "For the middle of the table",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-f66d59e0-aebf-46fa-a05e-d64e5c240ce1",
+          "title": "Cold meze",
+          "blurb": null,
+          "items": [
+            {
+              "id": "d6f5adca-0b09-4f8b-80ef-6a38e6b8702a",
+              "name": "Humus",
+              "note": "Crushed chickpeas with lemon juice, tahini and a hint of garlic.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/d6f5adca-0b09-4f8b-80ef-6a38e6b8702a.jpg"
+            },
+            {
+              "id": "412f6a68-eb13-4bb5-a51d-892e4d72dcb5",
+              "name": "Cacik (Tzatziki)",
+              "note": "Diced cucumber with creamy yoghurt, mint and a hint of garlic.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/412f6a68-eb13-4bb5-a51d-892e4d72dcb5.jpg"
+            },
+            {
+              "id": "c021d388-b086-4cb5-9a79-7c72f04962f4",
+              "name": "Pembe Sultan (Beetroot Tarator)",
+              "note": "Beetroot with creamy garlic yoghurt, a little mayonnaise and olive oil.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/c021d388-b086-4cb5-9a79-7c72f04962f4.jpg"
+            },
+            {
+              "id": "66103d8c-cb46-418e-a910-25d143974bc1",
+              "name": "Prawn Cocktail",
+              "note": "Classic prawn cocktail in a Marie Rose sauce with salad.",
+              "priceLabel": "£9.45",
+              "available": true,
+              "photo": "/dishes/66103d8c-cb46-418e-a910-25d143974bc1.jpg"
+            },
+            {
+              "id": "06a355d3-f995-4e29-894a-173209afb2af",
+              "name": "Saksuka",
+              "note": "Fried aubergine, potatoes, mixed peppers, onion and garlic with tomato sauce.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/06a355d3-f995-4e29-894a-173209afb2af.jpg"
+            },
+            {
+              "id": "721137f8-b55b-42eb-8fad-b07df4307902",
+              "name": "Natasha Salad",
+              "note": "Potatoes, carrot, green peas, mayonnaise, gherkins, lemon juice and olive oil.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/721137f8-b55b-42eb-8fad-b07df4307902.jpg"
+            },
+            {
+              "id": "665387e7-3e51-4b7c-9ad3-20915928bea0",
+              "name": "Ali Nazik",
+              "note": "Fried aubergine, red peppers, creamy yoghurt, garlic, tahini and olive oil.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/665387e7-3e51-4b7c-9ad3-20915928bea0.jpg"
+            },
+            {
+              "id": "bb90f904-193a-448b-b34c-e24d73176821",
+              "name": "Antep Ezme",
+              "note": "Fresh tomato, parsley, red onion, gherkins, chilli pepper, olive oil and lemon juice.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/bb90f904-193a-448b-b34c-e24d73176821.jpg"
+            },
+            {
+              "id": "9d9035b0-65ca-406e-a4f5-47a10820a14d",
+              "name": "Feta Cheese",
+              "note": null,
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/9d9035b0-65ca-406e-a4f5-47a10820a14d.jpg"
+            },
+            {
+              "id": "947d2dd9-f3d9-4526-9835-f06ff7a071eb",
+              "name": "Mixed Olives",
+              "note": null,
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": "/dishes/947d2dd9-f3d9-4526-9835-f06ff7a071eb.jpg"
+            },
+            {
+              "id": "0bb8fe69-3895-44e6-9c6b-7ee178dc7677",
+              "name": "Kisir",
+              "note": "Fine bulgur with tomato, parsley, spring onion and pomegranate molasses.",
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "2536ce7c-b66a-47d9-821e-030aa9e21d17",
+              "name": "Stuffed Vine Leaves",
+              "note": null,
+              "priceLabel": "£7.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "310d89ec-5fec-4fd5-abeb-d3b565bbf213",
+              "name": "Mixed Cold Meze",
+              "note": "Daily chef choice.",
+              "priceLabel": "£19.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-29bb91f0-2d0a-4aba-a7e2-7864a659ae5c",
+          "title": "Hot meze",
+          "blurb": null,
+          "items": [
+            {
+              "id": "6e507bde-3a85-4a52-9956-78b59ca30f13",
+              "name": "Sigara Boregi",
+              "note": "Deep-fried filo pastry filled with feta cheese and parsley, served with salad.",
+              "priceLabel": "£8.45",
+              "available": true,
+              "photo": "/dishes/6e507bde-3a85-4a52-9956-78b59ca30f13.jpg"
+            },
+            {
+              "id": "414bc994-925c-4257-b0d3-6816555ee438",
+              "name": "Falafel",
+              "note": "Broad beans, chickpeas, fresh vegetables and garlic, fried with sesame seeds and served with salad.",
+              "priceLabel": "£8.45",
+              "available": true,
+              "photo": "/dishes/414bc994-925c-4257-b0d3-6816555ee438.jpg"
+            },
+            {
+              "id": "1445db3e-6f44-4071-9ba3-157c8c14b7a4",
+              "name": "Sucuk",
+              "note": "Special spicy Turkish sausage cooked on the flat grill and garnished with salad.",
+              "priceLabel": "£9.45",
+              "available": true,
+              "photo": "/dishes/1445db3e-6f44-4071-9ba3-157c8c14b7a4.jpg"
+            },
+            {
+              "id": "dc1656f4-c424-4e6b-a368-bac409156881",
+              "name": "Halloumi",
+              "note": "Chargrilled traditional Turkish Cypriot cheese slices with olive oil, served with salad.",
+              "priceLabel": "£8.75",
+              "available": true,
+              "photo": "/dishes/dc1656f4-c424-4e6b-a368-bac409156881.jpg"
+            },
+            {
+              "id": "3640d14f-6105-4361-a871-1e0f30f86f4a",
+              "name": "Ciger (Liver)",
+              "note": "Pan-fried lamb's liver with onion, red and green peppers.",
+              "priceLabel": "£9.45",
+              "available": true,
+              "photo": "/dishes/3640d14f-6105-4361-a871-1e0f30f86f4a.jpg"
+            },
+            {
+              "id": "66fc40b9-c82a-4393-b50b-1b413dcba961",
+              "name": "Calamari",
+              "note": "Marinated fresh squid rings coated in flour and deep-fried, dressed with parsley and served with salad.",
+              "priceLabel": "£9.95",
+              "available": true,
+              "photo": "/dishes/66fc40b9-c82a-4393-b50b-1b413dcba961.jpg"
+            },
+            {
+              "id": "6af6c6c3-df8c-46cc-8e6f-e8991ac8935b",
+              "name": "Garlic Prawns",
+              "note": "Pan-fried king prawns in garlic, chilli and butter, served with salad.",
+              "priceLabel": "£10.45",
+              "available": true,
+              "photo": "/dishes/6af6c6c3-df8c-46cc-8e6f-e8991ac8935b.jpg"
+            },
+            {
+              "id": "e78bbbb9-8c9f-4163-847f-30e7dc11679e",
+              "name": "Mixed Hot Meze",
+              "note": "Chargrilled traditional halloumi cheese, Turkish sucuk, sigara boregi, falafel and calamari. 2 pcs of each item.",
+              "priceLabel": "£22.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "45deb503-00fc-470d-b957-72f00e382602",
+              "name": "Creamy Garlic Mushrooms",
+              "note": "Pan-fried mushrooms with garlic and double cream.",
+              "priceLabel": "£10.45",
+              "available": true,
+              "photo": "/dishes/45deb503-00fc-470d-b957-72f00e382602.jpg"
+            }
+          ]
+        },
+        {
+          "id": "s-8b53823b-cd53-44fc-8283-9e9bd98386b0",
+          "title": "Soup",
+          "blurb": null,
+          "items": [
+            {
+              "id": "f444ca38-c3ca-45d3-a81c-9dc0e31e99da",
+              "name": "Lentil Soup",
+              "note": "Red lentil soup, lemon.",
+              "priceLabel": "£8.40",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "24fb577f-acba-46bd-a0c7-974a3049bf9e",
+              "name": "Chicken Soup",
+              "note": "Traditional chicken soup.",
+              "priceLabel": "£8.40",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 24
+    },
+    {
+      "id": "s-d8370c4c-5a11-4e66-9b82-eb45d74e684a",
+      "title": "Sharing Platters",
+      "kicker": null,
+      "blurb": null,
+      "items": [
+        {
+          "id": "e0f03b72-334b-425e-b8c5-38550a50b312",
+          "name": "Platter For Family",
+          "note": "Mixed grill sharing platter for 4: 1 skewer lamb adana, 1 skewer chicken adana, 1 skewer lamb shish, 1 skewer chicken shish, 1 skewer chicken wings, 4 pieces of lamb ribs,4 pieces lamb Chops, mixed cold meze with Bread and salad",
+          "priceLabel": "£120.00",
+          "available": true,
+          "photo": "/dishes/e0f03b72-334b-425e-b8c5-38550a50b312.png"
+        }
+      ],
+      "groups": [],
+      "count": 1
+    },
+    {
+      "id": "s-ff165d03-3f48-46e7-807e-ee668256e5ba",
+      "title": "Main courses",
+      "kicker": "Over open charcoal",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-99eb4d94-3054-4862-a92a-1ef345973bd1",
+          "title": "Traditional Turkish grills",
+          "blurb": null,
+          "items": [
+            {
+              "id": "4ca949e4-dd0a-4172-a92b-8e5e26dafdc2",
+              "name": "Lamb Shish",
+              "note": "Marinated lamb cubes grilled on skewers. Served with rice and unlimited salad.",
+              "priceLabel": "£23.50",
+              "available": true,
+              "photo": "/dishes/4ca949e4-dd0a-4172-a92b-8e5e26dafdc2.jpg"
+            },
+            {
+              "id": "872bab4f-d581-41fc-b588-5faabce5339d",
+              "name": "Chicken Shish",
+              "note": "Marinated chicken breast cubes grilled on skewers. Served with rice and unlimited salad.",
+              "priceLabel": "£20.50",
+              "available": true,
+              "photo": "/dishes/872bab4f-d581-41fc-b588-5faabce5339d.jpg"
+            },
+            {
+              "id": "85f2b642-a4b3-4c36-b459-af0c2511c628",
+              "name": "Mixed Kebab",
+              "note": "One lamb shish and one chicken shish skewer. Served with rice and unlimited salad.",
+              "priceLabel": "£21.90",
+              "available": true,
+              "photo": "/dishes/85f2b642-a4b3-4c36-b459-af0c2511c628.jpg"
+            },
+            {
+              "id": "2d0a6e7b-2d9f-4078-aff3-ddcaf8fe6738",
+              "name": "Lamb Adana (Minced Lamb)",
+              "note": "Chargrilled minced lamb skewers. Served with rice and unlimited salad.",
+              "priceLabel": "£19.50",
+              "available": true,
+              "photo": "/dishes/2d0a6e7b-2d9f-4078-aff3-ddcaf8fe6738.jpg"
+            },
+            {
+              "id": "a59f88a9-5b55-436d-8961-8392fbf381c7",
+              "name": "Chicken Adana (Minced Chicken)",
+              "note": "Chargrilled minced chicken skewers. Served with rice and unlimited salad.",
+              "priceLabel": "£18.50",
+              "available": true,
+              "photo": "/dishes/a59f88a9-5b55-436d-8961-8392fbf381c7.jpg"
+            },
+            {
+              "id": "ee7c995d-c32c-43b0-abf8-7c99b74722eb",
+              "name": "Mixed Köfte (Adana)",
+              "note": "Chargrilled seasoned minced chicken and minced lamb skewers (1 each). Served with rice and unlimited salad.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": "/dishes/ee7c995d-c32c-43b0-abf8-7c99b74722eb.jpg"
+            },
+            {
+              "id": "61785622-117a-4aa7-8130-0d0ea3998197",
+              "name": "Chicken Wings (Kanat)",
+              "note": "Chargrilled seasoned chicken wings. Served with rice and unlimited salad.",
+              "priceLabel": "£17.50",
+              "available": true,
+              "photo": "/dishes/61785622-117a-4aa7-8130-0d0ea3998197.jpg"
+            },
+            {
+              "id": "56b6b494-07a2-4971-b47d-cc5cbff3b87e",
+              "name": "Lamb Chops (Pirzola)",
+              "note": "Chargrilled and marinated lamb chops. Served with rice and unlimited salad.",
+              "priceLabel": "£24.90",
+              "available": true,
+              "photo": "/dishes/56b6b494-07a2-4971-b47d-cc5cbff3b87e.jpg"
+            },
+            {
+              "id": "685fad23-741b-4c49-86c4-f8c524e8817e",
+              "name": "Lamb Ribs (Kaburga)",
+              "note": "Chargrilled and specially seasoned lamb ribs. Served with rice and unlimited salad.",
+              "priceLabel": "£22.90",
+              "available": true,
+              "photo": "/dishes/685fad23-741b-4c49-86c4-f8c524e8817e.jpg"
+            },
+            {
+              "id": "d0938a71-6e4d-4e33-b1b5-e47f63408603",
+              "name": "Lamb Beyti",
+              "note": "Marinated minced lamb seasoned with garlic, wrapped in lavash bread with cheese and topped with tomato sauce, then drizzled with butter and served with yoghurt. Served with rice and unlimited salad.",
+              "priceLabel": "£20.90",
+              "available": true,
+              "photo": "/dishes/d0938a71-6e4d-4e33-b1b5-e47f63408603.jpg"
+            },
+            {
+              "id": "1cfb6d07-19cb-4d71-a316-653c3f0d3d73",
+              "name": "Chicken Beyti",
+              "note": "Marinated minced chicken seasoned with garlic, wrapped in lavash bread with cheese and topped with tomato sauce, then drizzled with butter and served with yoghurt. Served with rice and unlimited salad.",
+              "priceLabel": "£19.90",
+              "available": true,
+              "photo": "/dishes/1cfb6d07-19cb-4d71-a316-653c3f0d3d73.jpg"
+            },
+            {
+              "id": "76657a0f-da3a-4479-a35a-0471b8904955",
+              "name": "Iskender Kebab",
+              "note": "Sliced grilled lamb on pieces of bread, topped with tomato sauce, yoghurt and melted butter. Served with rice and unlimited salad.",
+              "priceLabel": "£22.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "217fbb37-c4f6-42fb-839f-4c133d80b399",
+              "name": "Chicken Thigh",
+              "note": "Chargrilled seasoned chicken thigh. Served with rice and unlimited salad.",
+              "priceLabel": "£18.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "8b0f7834-9a45-4ad2-b632-de1a3392d1fd",
+              "name": "Ali Nazik Kebab",
+              "note": "Chargrilled minced lamb served on smoked aubergine purée with garlic yoghurt. Served with rice and unlimited salad.",
+              "priceLabel": "£22.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "1671f44e-66f5-4da3-9d51-71fd6e39d4f9",
+              "name": "Mixed EFES Kebab",
+              "note": "One skewer lamb shish,one skewer lamb Adana and one skewer chicken shish",
+              "priceLabel": "£29.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-466cce65-72ab-48c6-a662-6b36067dffe6",
+          "title": "Chef's specials",
+          "blurb": null,
+          "items": [
+            {
+              "id": "6d9b71cf-1d7a-4e6a-b712-9d46bd27f7b7",
+              "name": "Lamb Tava (Saute)",
+              "note": "Lamb cooked with onion, green Mediterranean peppers, fresh tomatoes and Mediterranean herbs in sauce, served with rice and salad.",
+              "priceLabel": "£20.90",
+              "available": true,
+              "photo": "/dishes/6d9b71cf-1d7a-4e6a-b712-9d46bd27f7b7.jpg"
+            },
+            {
+              "id": "4f7483a0-2989-4b64-897a-2cdc67421b96",
+              "name": "Chicken Tava (Saute)",
+              "note": "Finely diced chicken cooked with onion, green Mediterranean peppers, fresh tomatoes and Mediterranean herbs in sauce, with double cream served with rice and salad.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": "/dishes/4f7483a0-2989-4b64-897a-2cdc67421b96.jpg"
+            },
+            {
+              "id": "bf7050d6-2557-4064-8c2e-95a7b114a82a",
+              "name": "Lamb Moussaka",
+              "note": "Minced lamb with potato, red and green pepper, carrot, courgette, aubergine, bechamel sauce and mozzarella cheese, served with rice and salad.",
+              "priceLabel": "£20.90",
+              "available": true,
+              "photo": "/dishes/bf7050d6-2557-4064-8c2e-95a7b114a82a.jpg"
+            },
+            {
+              "id": "bbfdaf9b-43e9-445d-9ab2-82d4bfb8ac57",
+              "name": "Lamb Shank (Incik)",
+              "note": "Slow-cooked marinated lamb shank with onion, carrots, green and red peppers, served with mashed potato, gravy and salad.",
+              "priceLabel": "£24.90",
+              "available": true,
+              "photo": "/dishes/bbfdaf9b-43e9-445d-9ab2-82d4bfb8ac57.jpg"
+            },
+            {
+              "id": "a3b7640f-becc-4bc2-80b9-4e4ac77da4b5",
+              "name": "Prawn Güveç",
+              "note": "King prawns baked in the clay pot with herbs and Anatolian sauce.",
+              "priceLabel": "£21.90",
+              "available": true,
+              "photo": "/dishes/a3b7640f-becc-4bc2-80b9-4e4ac77da4b5.jpg"
+            },
+            {
+              "id": "2a42d078-c7e1-434e-8ea0-01ca0b731fe4",
+              "name": "Lamb Kebab With Yogurt",
+              "note": "Marinated lamb cubes grilled on skewers, laid on garlic yoghurt with Anatolian sauce, served with rice and salad.",
+              "priceLabel": "£24.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "e4bed419-b51c-4027-b29a-8c652518b677",
+              "name": "Chicken Kebab with Yogurt",
+              "note": "Marinated chicken breast cubes grilled on skewers, laid on garlic yoghurt with Anatolian sauce, served with rice and salad.",
+              "priceLabel": "£21.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7625a21f-49ae-4da0-b1b9-388dcfa6fdf0",
+              "name": "Patlican Güveç",
+              "note": "Aubergine baked in the clay pot with Anatolian sauce.",
+              "priceLabel": "£21.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "57c407c0-460e-4454-85c2-302ca5707b8f",
+              "name": "Blue Efes Chicken Tava",
+              "note": "Chicken cooked with mushrooms, peppers and onion in a creamy sauce.",
+              "priceLabel": "£19.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-d48aa199-5a47-4439-93b2-7c266d8c25e0",
+          "title": "Fish dishes",
+          "blurb": null,
+          "items": [
+            {
+              "id": "26cbc6b3-0f64-44a3-85b5-3013eebea6d2",
+              "name": "Sea Bass",
+              "note": "Whole grilled sea bass with red and green peppers, onion, broccoli, asparagus, baby corn, courgette and carrot, served with saute potatoes and salad.",
+              "priceLabel": "£22.50",
+              "available": true,
+              "photo": "/dishes/26cbc6b3-0f64-44a3-85b5-3013eebea6d2.jpg"
+            },
+            {
+              "id": "d5907285-a612-43ed-a611-8ff0f7a5a814",
+              "name": "Salmon",
+              "note": "Oven-baked salmon with red and green peppers, onion, mushrooms, broccoli, asparagus, baby corn, courgette and carrot, then drizzled with prawns and butter, served with saute potatoes and salad.",
+              "priceLabel": "£23.90",
+              "available": true,
+              "photo": "/dishes/d5907285-a612-43ed-a611-8ff0f7a5a814.jpg"
+            },
+            {
+              "id": "148e35e8-2b33-4987-b6e4-9dcdc9297662",
+              "name": "Sea Bream",
+              "note": null,
+              "priceLabel": "£22.50",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-53ea0284-fa0b-4cd0-a9ec-0bae5fddcc28",
+          "title": "Steak",
+          "blurb": null,
+          "items": [
+            {
+              "id": "f5046efd-d086-4e7c-a66e-e25633abcbc0",
+              "name": "12 oz Rib Eye Steak",
+              "note": "Chargrilled to your liking, served with chips and salad. Choice of mushroom sauce or peppercorn sauce.",
+              "priceLabel": "£30.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "e5bf17df-d201-4698-a5b0-90b0e21845b5",
+              "name": "12 oz Sirloin Steak",
+              "note": "Chargrilled to your liking, served with chips and salad. Choice of mushroom sauce or peppercorn sauce.",
+              "priceLabel": "£34.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-5446f42b-619d-4d29-9fb4-5b19ad113333",
+          "title": "Pasta",
+          "blurb": null,
+          "items": [
+            {
+              "id": "044a4974-9572-44c3-9db8-4af28f198671",
+              "name": "Efes Pasta",
+              "note": "Chicken, cream, mushroom, parmesan cheese.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "44a969d0-3394-4c36-bca9-956430f7919d",
+              "name": "Penne Arrabbiata",
+              "note": "Red pepper, green pepper, tomato, parsley, parmesan cheese.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "02cf3d03-d882-470e-911e-67cfe0fa24b6",
+              "name": "Spaghetti Bolognese",
+              "note": "Beef.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 32
+    },
+    {
+      "id": "s-8e42692c-b862-432d-a012-ab9e8a2a194d",
+      "title": "Vegetarian & salads",
+      "kicker": null,
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-f6111adb-3e38-43c2-af52-43c7c77081e6",
+          "title": "Vegetarian dishes",
+          "blurb": null,
+          "items": [
+            {
+              "id": "05c10b43-ea7e-4523-8f55-2a1f24082843",
+              "name": "Vegetarian Moussaka",
+              "note": "Potato, red and green pepper, carrot, courgette, aubergine, bechamel sauce and mozzarella cheese, served with rice.",
+              "priceLabel": "£19.90",
+              "available": true,
+              "photo": "/dishes/05c10b43-ea7e-4523-8f55-2a1f24082843.jpg"
+            },
+            {
+              "id": "f8feafa2-f5a2-4ee1-86f1-ac34c73446ff",
+              "name": "Imam Bayildi",
+              "note": "Fried aubergine, onion, fresh tomato, garlic and parsley with Anatolian sauce and cheese, served with rice and salad.",
+              "priceLabel": "£19.90",
+              "available": true,
+              "photo": "/dishes/f8feafa2-f5a2-4ee1-86f1-ac34c73446ff.jpg"
+            },
+            {
+              "id": "e3417575-89b2-4018-bc5f-e3595a3d63f5",
+              "name": "Mixed Vegetable Pan with Yoghurt",
+              "note": "Pan-cooked seasonal vegetables with garlic and herbs, served with yoghurt.",
+              "priceLabel": "£20.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "4c4f1b3b-93ba-406a-b5c9-c4c9ad0ca3b6",
+              "name": "Falafel",
+              "note": "Fried broad beans, chickpeas, fresh vegetables, garlic and sesame seeds, served with rice and salad.",
+              "priceLabel": "£18.90",
+              "available": true,
+              "photo": "/dishes/4c4f1b3b-93ba-406a-b5c9-c4c9ad0ca3b6.jpg"
+            }
+          ]
+        },
+        {
+          "id": "s-8e6503cf-32e6-41c4-a529-701a7f121fdb",
+          "title": "Salads",
+          "blurb": null,
+          "items": [
+            {
+              "id": "fddbe12b-b0f4-4ab9-9e8b-23295eaf31a1",
+              "name": "Turkish Salad",
+              "note": null,
+              "priceLabel": "£12.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "16ecbf7e-ef3b-4f27-a7c4-88b08df1193f",
+              "name": "Caesar Salad",
+              "note": null,
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "82ccd846-623a-4f29-b650-49e7f6a9905c",
+              "name": "Avocado & Halloumi Salad",
+              "note": null,
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 7
+    },
+    {
+      "id": "s-7cef0e66-6c28-439a-a1e6-53e11888ef60",
+      "title": "Pide, kids & sides",
+      "kicker": "From the oven",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-39907c94-c179-43ba-b52d-900dc29fd78c",
+          "title": "Pide – Turkish pizza",
+          "blurb": null,
+          "items": [
+            {
+              "id": "3bf9bcf2-c560-44da-8093-1bb5e9aaaf0e",
+              "name": "Spinach and Feta Cheese Pide",
+              "note": "Freshly baked pastry with spinach, feta cheese, onion and lightly sprinkled red pepper flakes.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": "/dishes/3bf9bcf2-c560-44da-8093-1bb5e9aaaf0e.jpg"
+            },
+            {
+              "id": "e949f93f-b7c8-4569-ba12-52484779c419",
+              "name": "Sucuklu Pide",
+              "note": "Freshly baked pastry with spicy garlic sausage, tomatoes and peppers, topped with mozzarella cheese.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": "/dishes/e949f93f-b7c8-4569-ba12-52484779c419.jpg"
+            },
+            {
+              "id": "a2eae31c-450b-4fc8-89a1-ff21fc04c330",
+              "name": "Kiymali Pide",
+              "note": "Freshly baked pastry with minced lamb, red pepper, green peppers, tomato, onion, garlic, parsley and mozzarella cheese.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": "/dishes/a2eae31c-450b-4fc8-89a1-ff21fc04c330.jpg"
+            },
+            {
+              "id": "e187bcd9-0981-434a-902a-0a4429dc135e",
+              "name": "Lahmacun",
+              "note": "Freshly baked pastry lightly topped with minced lamb.",
+              "priceLabel": "£8.40",
+              "available": true,
+              "photo": "/dishes/e187bcd9-0981-434a-902a-0a4429dc135e.jpg"
+            },
+            {
+              "id": "08e52b32-adf6-4def-8c6a-e4f76129789e",
+              "name": "Kasarli Pide",
+              "note": "Freshly baked pastry with Anatolian sauce, loaded with mozzarella cheese.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": "/dishes/08e52b32-adf6-4def-8c6a-e4f76129789e.jpg"
+            },
+            {
+              "id": "d27e947c-aa2f-4488-91c2-dc2ff140993c",
+              "name": "Vegetable Pide",
+              "note": "Freshly baked pastry with marinated onions, garlic, courgette, aubergine, tomato, pepper and mushrooms, topped with mozzarella cheese.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": "/dishes/d27e947c-aa2f-4488-91c2-dc2ff140993c.jpg"
+            },
+            {
+              "id": "d988a37e-b3f3-4ab5-be78-1277712612fd",
+              "name": "Kusbasi Pide",
+              "note": "Small, bite-sized cubes of meat, with tomatoes, green and red peppers, onion and parsley.",
+              "priceLabel": "£13.90",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-422691a2-0155-4d6d-a840-1db1e9a510d3",
+          "title": "Kids menu",
+          "blurb": null,
+          "items": [
+            {
+              "id": "9d19f8f5-f7f7-4944-b1d3-ec0d4d13be6a",
+              "name": "Chicken Nuggets",
+              "note": "Includes a fruit juice — orange, apple, cranberry or pineapple.",
+              "priceLabel": "£9.40",
+              "available": true,
+              "photo": "/dishes/9d19f8f5-f7f7-4944-b1d3-ec0d4d13be6a.jpg"
+            },
+            {
+              "id": "023c4e7b-e339-470d-b8e8-efb794452895",
+              "name": "Shish Kebab Half",
+              "note": "Includes a fruit juice — orange, apple, cranberry or pineapple.",
+              "priceLabel": "£10.90",
+              "available": true,
+              "photo": "/dishes/023c4e7b-e339-470d-b8e8-efb794452895.jpg"
+            },
+            {
+              "id": "50ad05f4-9f9d-42ef-813e-f397e68a6804",
+              "name": "Chicken Wings",
+              "note": "Includes a fruit juice — orange, apple, cranberry or pineapple.",
+              "priceLabel": "£10.40",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "7dc25e6d-709f-491d-a40c-49e8b2b9da06",
+              "name": "Chicken Kebab Half",
+              "note": "Includes a fruit juice — orange, apple, cranberry or pineapple.",
+              "priceLabel": "£10.40",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-0a684b37-334a-4427-88a4-78c96e386b4f",
+          "title": "Side orders",
+          "blurb": null,
+          "items": [
+            {
+              "id": "1f4bfd84-278b-42d5-a965-2e8df67d71ab",
+              "name": "Rice",
+              "note": null,
+              "priceLabel": "£4.40",
+              "available": true,
+              "photo": "/dishes/1f4bfd84-278b-42d5-a965-2e8df67d71ab.jpg"
+            },
+            {
+              "id": "a7241412-098e-4294-bc84-addb22a7bca4",
+              "name": "Chips",
+              "note": null,
+              "priceLabel": "£5.00",
+              "available": true,
+              "photo": "/dishes/a7241412-098e-4294-bc84-addb22a7bca4.jpg"
+            },
+            {
+              "id": "fa7a6091-b0f3-4c7e-9120-3948d2c842cf",
+              "name": "Mashed Potato",
+              "note": null,
+              "priceLabel": "£5.40",
+              "available": true,
+              "photo": "/dishes/fa7a6091-b0f3-4c7e-9120-3948d2c842cf.jpg"
+            },
+            {
+              "id": "46611673-6f6f-465a-b8c8-e85c6f683de0",
+              "name": "Yogurt",
+              "note": null,
+              "priceLabel": "£4.40",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "34d22f9b-1252-469c-8f6d-3211e17d7c05",
+              "name": "Bulgur Rice",
+              "note": null,
+              "priceLabel": "£4.40",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "f5ef9699-732b-4fa4-abbc-2cc5f20d4b1f",
+              "name": "Bread",
+              "note": null,
+              "priceLabel": "£3.50",
+              "available": true,
+              "photo": "/dishes/f5ef9699-732b-4fa4-abbc-2cc5f20d4b1f.jpg"
+            }
+          ]
+        }
+      ],
+      "count": 17
+    },
+    {
+      "id": "s-f8aabff9-dd71-4b7c-9cdd-3660c30bab64",
+      "title": "Desserts",
+      "kicker": "Sweet endings",
+      "blurb": null,
+      "items": [
+        {
+          "id": "a2e5111f-3eb6-49a6-962e-bec195bc3b54",
+          "name": "Home Made Baklava",
+          "note": "A famous Turkish dessert made from sweet layers of filo pastry with chopped pistachio nuts and syrup.",
+          "priceLabel": "£7.50",
+          "available": true,
+          "photo": "/dishes/a2e5111f-3eb6-49a6-962e-bec195bc3b54.jpg"
+        },
+        {
+          "id": "8510625c-1232-4847-ac00-aafa01f0320e",
+          "name": "Home Made Künefe",
+          "note": "A traditional dessert of shredded pastry filled with cheese, baked in the oven and finished with honey syrup.",
+          "priceLabel": "£8.50",
+          "available": true,
+          "photo": "/dishes/8510625c-1232-4847-ac00-aafa01f0320e.png"
+        },
+        {
+          "id": "dcdf0a37-e521-4831-b01f-7f1229411ac4",
+          "name": "Rice Pudding (Sütlaç)",
+          "note": "Baked Turkish rice pudding.",
+          "priceLabel": "£7.50",
+          "available": true,
+          "photo": "/dishes/dcdf0a37-e521-4831-b01f-7f1229411ac4.png"
+        },
+        {
+          "id": "816aa069-93cf-4f2d-99e4-f6fea8c92099",
+          "name": "Sekerpare",
+          "note": "Soft semolina cookies soaked in syrup.",
+          "priceLabel": "£7.50",
+          "available": true,
+          "photo": "/dishes/816aa069-93cf-4f2d-99e4-f6fea8c92099.png"
+        },
+        {
+          "id": "1f607557-b271-4a8d-9ee3-37bc29b268c9",
+          "name": "Ice Cream",
+          "note": null,
+          "priceLabel": "£7.00",
+          "available": true,
+          "photo": null
+        }
+      ],
+      "groups": [],
+      "count": 5
+    },
+    {
+      "id": "s-dd053414-7b06-49be-a6fc-68b0dd7001c8",
+      "title": "Hot drinks",
+      "kicker": "Tea, coffee, and the rest",
+      "blurb": null,
+      "items": [],
+      "groups": [
+        {
+          "id": "s-4f237499-0ac6-49a2-b056-a2b297225419",
+          "title": "Hot beverages",
+          "blurb": null,
+          "items": [
+            {
+              "id": "83fb2e1c-cd3d-4837-9222-4c41f1dbb9b1",
+              "name": "Turkish Tea",
+              "note": null,
+              "priceLabel": "£2.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "595466f8-6718-43b9-9998-4cfb4a245c34",
+              "name": "English Tea",
+              "note": null,
+              "priceLabel": "£2.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "baa4c4d5-ba60-466d-89d3-92cdc2da8cb6",
+              "name": "Green Tea",
+              "note": null,
+              "priceLabel": "£2.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "6c82d3ba-4f2b-44e0-b987-5d8664af6af6",
+              "name": "Peppermint Tea",
+              "note": null,
+              "priceLabel": "£2.50",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "1b77979d-506e-42e9-9be2-f7ef3150943e",
+              "name": "Americano",
+              "note": null,
+              "priceLabel": "£3.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "4be95b80-f553-4b52-9d3e-65b5954b3b3d",
+              "name": "Single Espresso",
+              "note": null,
+              "priceLabel": "£3.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "df484727-746e-4f6d-8b9b-3f4063375b50",
+              "name": "Double Espresso",
+              "note": null,
+              "priceLabel": "£3.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "9c17b97e-0e32-48c9-857a-5c78c683272d",
+              "name": "Turkish Coffee",
+              "note": null,
+              "priceLabel": "£3.25",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "5142094e-1109-4a0a-ae43-27bdcb5b7fab",
+              "name": "Cappuccino",
+              "note": null,
+              "priceLabel": "£3.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "668eede1-f196-4587-805a-dff7483ab9b6",
+              "name": "Flat White",
+              "note": null,
+              "priceLabel": "£3.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "e7745477-3be3-407e-b3f9-9898a12b73ba",
+              "name": "Latte",
+              "note": null,
+              "priceLabel": "£3.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "e2a839f5-c6a4-4cb2-bb82-8206387fb423",
+              "name": "Vanilla Latte",
+              "note": null,
+              "priceLabel": "£3.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "8962ef4a-fcaa-4849-a30b-157c19ca84ee",
+              "name": "Caramel Latte",
+              "note": null,
+              "priceLabel": "£3.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "a1bd885b-629c-42fa-971b-94b91cc347c3",
+              "name": "Almond Latte",
+              "note": null,
+              "priceLabel": "£3.95",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "193dc355-1a49-40c6-b7b4-c0842769cec9",
+              "name": "Hot Chocolate",
+              "note": null,
+              "priceLabel": "£3.45",
+              "available": true,
+              "photo": null
+            }
+          ]
+        },
+        {
+          "id": "s-0c4dd3e1-d075-4917-8864-90db773cb813",
+          "title": "Liqueur coffees",
+          "blurb": null,
+          "items": [
+            {
+              "id": "215070c6-ceb1-4ff8-8c5a-f1b17bb3fc4c",
+              "name": "Caribbean Coffee",
+              "note": "Filter coffee with dark rum and fresh cream.",
+              "priceLabel": "£6.45",
+              "available": true,
+              "photo": null
+            },
+            {
+              "id": "a43faf11-5382-4415-ac67-0a172e12997e",
+              "name": "Calypso Coffee",
+              "note": "Filter coffee with Tia Maria and fresh cream.",
+              "priceLabel": "£6.45",
+              "available": true,
+              "photo": null
+            }
+          ]
+        }
+      ],
+      "count": 17
+    },
+    {
+      "id": "s-685150b5-0e91-4d4a-8749-81fa3ca61ef3",
+      "title": "Lunch Menu",
+      "kicker": null,
+      "blurb": null,
+      "items": [
+        {
+          "id": "56054e18-6229-4dce-902f-0c07904c2b86",
+          "name": "Lunch Menu - 2 Courses",
+          "note": "Choose one starter and one main course. Available 12pm - 4pm. Starters: Soup of the Day, Humus, Saksuka, Cacik (Tzatziki), Antep Ezme (spicy or mild), Kisir, Stuffed Vine Leaves, Mixed Olives, Halloumi, Sucuk or Sigara Boregi. Main courses: Chicken Shish, Chicken Wings, Chicken Adana, Lamb Adana, Lahmacun, Pide (spinach, minced meat or cheese), Lasagne or Spaghetti Bolognese.",
+          "priceLabel": "£15.90",
+          "available": true,
+          "photo": "/dishes/56054e18-6229-4dce-902f-0c07904c2b86.png"
+        },
+        {
+          "id": "1123db4a-b2dc-4dc1-ad25-bda442415d30",
+          "name": "Lunch Menu - 3 Courses",
+          "note": "Choose one starter, one main course and one dessert. Available 12pm - 4pm. Starters: Soup of the Day, Humus, Saksuka, Cacik (Tzatziki), Antep Ezme (spicy or mild), Kisir, Stuffed Vine Leaves, Mixed Olives, Halloumi, Sucuk or Sigara Boregi. Main courses: Chicken Shish, Chicken Wings, Chicken Adana, Lamb Adana, Lahmacun, Pide (spinach, minced meat or cheese), Lasagne or Spaghetti Bolognese. Desserts: Ice Cream, Rice Pudding (Sütlaç) or Sekerpare.",
+          "priceLabel": "£18.90",
+          "available": true,
+          "photo": "/dishes/1123db4a-b2dc-4dc1-ad25-bda442415d30.png"
+        },
+        {
+          "id": "f088a326-1bb1-4629-8808-1b62fc927eb2",
+          "name": "Chicken Adana Wrap, Chips & Can of Drink",
+          "note": "Lunch special offer, available 12pm - 4pm.",
+          "priceLabel": "£15.90",
+          "available": true,
+          "photo": null
+        },
+        {
+          "id": "6279755d-fbfc-4560-b026-c8d79a8b88fa",
+          "name": "Lamb Adana Wrap, Chips & Can of Drink",
+          "note": "Lunch special offer, available 12pm - 4pm.",
+          "priceLabel": "£16.90",
+          "available": true,
+          "photo": null
+        },
+        {
+          "id": "4d9b94a4-4839-41ce-961b-ed1e98b52efe",
+          "name": "Falafel Wrap, Chips & Can of Drink",
+          "note": "Lunch special offer, available 12pm - 4pm.",
+          "priceLabel": "£13.90",
+          "available": true,
+          "photo": null
+        },
+        {
+          "id": "527e98db-9243-4f8e-8a4b-67c09bc3d5d9",
+          "name": "Halloumi Wrap, Chips & Can of Drink",
+          "note": "Lunch special offer, available 12pm - 4pm.",
+          "priceLabel": "£13.90",
+          "available": true,
+          "photo": null
+        },
+        {
+          "id": "35686246-70ca-4b71-9b64-5dc7ea51f46d",
+          "name": "Lahmacun, Chips & Can of Drink",
+          "note": "Lunch special offer, available 12pm - 4pm.",
+          "priceLabel": "£10.90",
+          "available": true,
+          "photo": null
+        }
+      ],
+      "groups": [],
+      "count": 7
+    }
+  ],
+  "chapters": [
+    {
+      "numeral": "I",
+      "id": "fire",
+      "title": "Ocakbaşı",
+      "subtitle": "Over open charcoal",
+      "body": "",
+      "image": "/images/ocakbasi-skewers.jpg",
+      "accent": "",
+      "price": "from £17.50",
+      "menuAnchor": "s-99eb4d94-3054-4862-a92a-1ef345973bd1"
+    },
+    {
+      "numeral": "II",
+      "id": "meze",
+      "title": "Meze",
+      "subtitle": "For the middle of the table",
+      "body": "",
+      "image": "/images/meze-spread.jpg",
+      "accent": "",
+      "price": "from £7.95",
+      "menuAnchor": "s-46c19b63-bb59-4091-a11d-d71716e757af"
+    },
+    {
+      "numeral": "III",
+      "id": "oven",
+      "title": "The Oven",
+      "subtitle": "Bread, pide, lahmacun",
+      "body": "",
+      "image": "/images/bread-oven.jpg",
+      "accent": "",
+      "price": "from £3.50",
+      "menuAnchor": "s-7cef0e66-6c28-439a-a1e6-53e11888ef60"
+    },
+    {
+      "numeral": "IV",
+      "id": "sweet",
+      "title": "Tatlı & Çay",
+      "subtitle": "Something sweet with the tea",
+      "body": "",
+      "image": "/images/tea-kilim.jpg",
+      "accent": "",
+      "price": "from £7.00",
+      "menuAnchor": "s-f8aabff9-dd71-4b7c-9cdd-3660c30bab64"
+    }
+  ],
+  "rail": [
+    {
+      "id": "4ca949e4-dd0a-4172-a92b-8e5e26dafdc2",
+      "name": "Lamb Shish",
+      "price": "£23.50",
+      "note": "Marinated lamb cubes grilled on skewers. Served with rice and unlimited salad.",
+      "photo": "/dishes/4ca949e4-dd0a-4172-a92b-8e5e26dafdc2.jpg",
+      "available": true
+    },
+    {
+      "id": "872bab4f-d581-41fc-b588-5faabce5339d",
+      "name": "Chicken Shish",
+      "price": "£20.50",
+      "note": "Marinated chicken breast cubes grilled on skewers. Served with rice and unlimited salad.",
+      "photo": "/dishes/872bab4f-d581-41fc-b588-5faabce5339d.jpg",
+      "available": true
+    },
+    {
+      "id": "85f2b642-a4b3-4c36-b459-af0c2511c628",
+      "name": "Mixed Kebab",
+      "price": "£21.90",
+      "note": "One lamb shish and one chicken shish skewer. Served with rice and unlimited salad.",
+      "photo": "/dishes/85f2b642-a4b3-4c36-b459-af0c2511c628.jpg",
+      "available": true
+    },
+    {
+      "id": "2d0a6e7b-2d9f-4078-aff3-ddcaf8fe6738",
+      "name": "Lamb Adana (Minced Lamb)",
+      "price": "£19.50",
+      "note": "Chargrilled minced lamb skewers. Served with rice and unlimited salad.",
+      "photo": "/dishes/2d0a6e7b-2d9f-4078-aff3-ddcaf8fe6738.jpg",
+      "available": true
+    },
+    {
+      "id": "a59f88a9-5b55-436d-8961-8392fbf381c7",
+      "name": "Chicken Adana (Minced Chicken)",
+      "price": "£18.50",
+      "note": "Chargrilled minced chicken skewers. Served with rice and unlimited salad.",
+      "photo": "/dishes/a59f88a9-5b55-436d-8961-8392fbf381c7.jpg",
+      "available": true
+    },
+    {
+      "id": "ee7c995d-c32c-43b0-abf8-7c99b74722eb",
+      "name": "Mixed Köfte (Adana)",
+      "price": "£18.90",
+      "note": "Chargrilled seasoned minced chicken and minced lamb skewers (1 each). Served with rice and unlimited salad.",
+      "photo": "/dishes/ee7c995d-c32c-43b0-abf8-7c99b74722eb.jpg",
+      "available": true
+    },
+    {
+      "id": "61785622-117a-4aa7-8130-0d0ea3998197",
+      "name": "Chicken Wings (Kanat)",
+      "price": "£17.50",
+      "note": "Chargrilled seasoned chicken wings. Served with rice and unlimited salad.",
+      "photo": "/dishes/61785622-117a-4aa7-8130-0d0ea3998197.jpg",
+      "available": true
+    },
+    {
+      "id": "56b6b494-07a2-4971-b47d-cc5cbff3b87e",
+      "name": "Lamb Chops (Pirzola)",
+      "price": "£24.90",
+      "note": "Chargrilled and marinated lamb chops. Served with rice and unlimited salad.",
+      "photo": "/dishes/56b6b494-07a2-4971-b47d-cc5cbff3b87e.jpg",
+      "available": true
+    },
+    {
+      "id": "685fad23-741b-4c49-86c4-f8c524e8817e",
+      "name": "Lamb Ribs (Kaburga)",
+      "price": "£22.90",
+      "note": "Chargrilled and specially seasoned lamb ribs. Served with rice and unlimited salad.",
+      "photo": "/dishes/685fad23-741b-4c49-86c4-f8c524e8817e.jpg",
+      "available": true
+    },
+    {
+      "id": "d0938a71-6e4d-4e33-b1b5-e47f63408603",
+      "name": "Lamb Beyti",
+      "price": "£20.90",
+      "note": "Marinated minced lamb seasoned with garlic, wrapped in lavash bread with cheese and topped with tomato sauce, then drizzled with butter and served with yoghurt. Served with rice and unlimited salad.",
+      "photo": "/dishes/d0938a71-6e4d-4e33-b1b5-e47f63408603.jpg",
+      "available": true
+    },
+    {
+      "id": "1cfb6d07-19cb-4d71-a316-653c3f0d3d73",
+      "name": "Chicken Beyti",
+      "price": "£19.90",
+      "note": "Marinated minced chicken seasoned with garlic, wrapped in lavash bread with cheese and topped with tomato sauce, then drizzled with butter and served with yoghurt. Served with rice and unlimited salad.",
+      "photo": "/dishes/1cfb6d07-19cb-4d71-a316-653c3f0d3d73.jpg",
+      "available": true
+    },
+    {
+      "id": "76657a0f-da3a-4479-a35a-0471b8904955",
+      "name": "Iskender Kebab",
+      "price": "£22.90",
+      "note": "Sliced grilled lamb on pieces of bread, topped with tomato sauce, yoghurt and melted butter. Served with rice and unlimited salad.",
+      "photo": null,
+      "available": true
+    },
+    {
+      "id": "217fbb37-c4f6-42fb-839f-4c133d80b399",
+      "name": "Chicken Thigh",
+      "price": "£18.50",
+      "note": "Chargrilled seasoned chicken thigh. Served with rice and unlimited salad.",
+      "photo": null,
+      "available": true
+    },
+    {
+      "id": "8b0f7834-9a45-4ad2-b632-de1a3392d1fd",
+      "name": "Ali Nazik Kebab",
+      "price": "£22.90",
+      "note": "Chargrilled minced lamb served on smoked aubergine purée with garlic yoghurt. Served with rice and unlimited salad.",
+      "photo": null,
+      "available": true
+    },
+    {
+      "id": "1671f44e-66f5-4da3-9d51-71fd6e39d4f9",
+      "name": "Mixed EFES Kebab",
+      "price": "£29.90",
+      "note": "One skewer lamb shish,one skewer lamb Adana and one skewer chicken shish",
+      "photo": null,
+      "available": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "s-0a5b2e45-5432-4780-a0a3-06f03eb1e0c8",
+      "title": "Spirits, beer & soft drinks",
+      "kicker": "From the bar",
+      "desc": null,
+      "image": "/images/tea-pour.jpg",
+      "price": "from £1.95",
+      "count": 54
+    },
+    {
+      "id": "s-ed962011-3b8f-4faa-b3f9-f83eb54522d8",
+      "title": "Wine",
+      "kicker": "To pour with dinner",
+      "desc": null,
+      "image": "/images/tea-pour.jpg",
+      "price": "from £21.95",
+      "count": 19
+    },
+    {
+      "id": "s-580591a8-6dfb-4a78-8d21-ce131b3ccdc5",
+      "title": "Cocktails, mocktails & shots",
+      "kicker": "Shaken and stirred",
+      "desc": null,
+      "image": "/images/tea-pour.jpg",
+      "price": "from £4.95",
+      "count": 20
+    },
+    {
+      "id": "s-46c19b63-bb59-4091-a11d-d71716e757af",
+      "title": "Starters",
+      "kicker": "For the middle of the table",
+      "desc": null,
+      "image": "/images/meze-tray.jpg",
+      "price": "from £7.95",
+      "count": 24
+    },
+    {
+      "id": "s-d8370c4c-5a11-4e66-9b82-eb45d74e684a",
+      "title": "Sharing Platters",
+      "kicker": null,
+      "desc": null,
+      "image": null,
+      "price": "from £120.00",
+      "count": 1
+    },
+    {
+      "id": "s-ff165d03-3f48-46e7-807e-ee668256e5ba",
+      "title": "Main courses",
+      "kicker": "Over open charcoal",
+      "desc": null,
+      "image": "/images/grill-board.jpg",
+      "price": "from £17.50",
+      "count": 32
+    },
+    {
+      "id": "s-8e42692c-b862-432d-a012-ab9e8a2a194d",
+      "title": "Vegetarian & salads",
+      "kicker": null,
+      "desc": null,
+      "image": null,
+      "price": "from £12.90",
+      "count": 7
+    },
+    {
+      "id": "s-7cef0e66-6c28-439a-a1e6-53e11888ef60",
+      "title": "Pide, kids & sides",
+      "kicker": "From the oven",
+      "desc": null,
+      "image": "/images/flatbread-plate.jpg",
+      "price": "from £3.50",
+      "count": 17
+    },
+    {
+      "id": "s-f8aabff9-dd71-4b7c-9cdd-3660c30bab64",
+      "title": "Desserts",
+      "kicker": "Sweet endings",
+      "desc": null,
+      "image": "/images/tea-rug.jpg",
+      "price": "from £7.00",
+      "count": 5
+    },
+    {
+      "id": "s-dd053414-7b06-49be-a6fc-68b0dd7001c8",
+      "title": "Hot drinks",
+      "kicker": "Tea, coffee, and the rest",
+      "desc": null,
+      "image": "/images/tea-pour.jpg",
+      "price": "from £2.50",
+      "count": 17
+    },
+    {
+      "id": "s-685150b5-0e91-4d4a-8749-81fa3ca61ef3",
+      "title": "Lunch Menu",
+      "kicker": null,
+      "desc": null,
+      "image": null,
+      "price": "from £10.90",
+      "count": 7
+    }
+  ],
+  "hours": {
+    "rows": [
+      {
+        "weekday": "monday",
+        "label": "Monday",
+        "short": "Mon",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      },
+      {
+        "weekday": "tuesday",
+        "label": "Tuesday",
+        "short": "Tue",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      },
+      {
+        "weekday": "wednesday",
+        "label": "Wednesday",
+        "short": "Wed",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      },
+      {
+        "weekday": "thursday",
+        "label": "Thursday",
+        "short": "Thu",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": true
+      },
+      {
+        "weekday": "friday",
+        "label": "Friday",
+        "short": "Fri",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      },
+      {
+        "weekday": "saturday",
+        "label": "Saturday",
+        "short": "Sat",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      },
+      {
+        "weekday": "sunday",
+        "label": "Sunday",
+        "short": "Sun",
+        "value": "12:00 – 22:00",
+        "closed": false,
+        "today": false
+      }
+    ],
+    "strip": "7 days · till 22:00",
+    "line": "Open 7 days · till 22:00"
+  },
+  "links": {
+    "order": "https://blue-efes.swiftt.ai/order?src=site",
+    "book": "https://blue-efes.swiftt.ai/book",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Blue%20Efes%2C%209%20Claremont%20Street%2C%20Shrewsbury%2C%20SY1%201QG",
+    "mapEmbed": "https://www.google.com/maps?q=Blue%20Efes%2C%209%20Claremont%20Street%2C%20Shrewsbury%2C%20SY1%201QG&output=embed",
+    "phoneHref": "tel:01743669889",
+    "emailHref": "mailto:info@blueefes.co.uk"
+  },
+  "stats": {
+    "sections": 11,
+    "dishes": 203,
+    "withPhotos": 76,
+    "withModels": 0
+  }
+}
